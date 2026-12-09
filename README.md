@@ -15,6 +15,6 @@ My physics background helps with that. Ideas from statistical mechanics, many-bo
 - [NeurIPS Ariel Data Challenge](https://github.com/Ira-Sharma/NeurIPS-Ariel-Data-Exploration): exoplanet atmosphere spectra from simulated transits. Ranked 359 of 1,152.
 - [Prospect selection under a contact cap](https://github.com/NatalTiger26/ML-BA-prospect-selection): uplift models vs simple rules on a randomised email experiment.
 
-Physics background: BS-MS thesis on *Studying Many-Body Quantum Chaos using Exact Diagonalization* (spin-1 Heisenberg chains, random matrix theory).
+Physics background: my BS-MS thesis, *Studying Many-Body Quantum Chaos using Exact Diagonalization* (spin-1 Heisenberg chains, random matrix theory).
 
 [LinkedIn](https://www.linkedin.com/in/ajay-sharma-4466a718b/)
