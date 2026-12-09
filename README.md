@@ -1,9 +1,11 @@
 # Ajay Sharma
 
-I studied physics at IISER Mohali (BS-MS) and I am now in the founding MSAI cohort at Plaksha University.
-I work where machine learning meets physics.
+I trained as a physicist and moved into machine learning. I did a BS-MS in physics at IISER Mohali, and I am now in the founding MSAI cohort at Plaksha University.
 
-**Interests:** interpretability, world models, AI for science, quantum many-body physics, statistical mechanics, robust AI.
+My focus is machine learning itself. I want to understand how neural networks learn and why they work, and I follow recent advances in the field closely.
+My physics background helps with that. Ideas from statistical mechanics, many-body systems and random matrix theory give me useful ways to think about training dynamics, representations and model behaviour.
+
+**Interests:** interpretability, world models, how neural networks learn, robust and trustworthy AI.
 
 ### Selected work
 
@@ -13,6 +15,6 @@ I work where machine learning meets physics.
 - [NeurIPS Ariel Data Challenge](https://github.com/Ira-Sharma/NeurIPS-Ariel-Data-Exploration): exoplanet atmosphere spectra from simulated transits. Ranked 359 of 1,152.
 - [Prospect selection under a contact cap](https://github.com/NatalTiger26/ML-BA-prospect-selection): uplift models vs simple rules on a randomised email experiment.
 
-BS-MS thesis: *Studying Many-Body Quantum Chaos using Exact Diagonalization* (spin-1 Heisenberg chains, random matrix theory).
+Physics background: BS-MS thesis on *Studying Many-Body Quantum Chaos using Exact Diagonalization* (spin-1 Heisenberg chains, random matrix theory).
 
 [LinkedIn](https://www.linkedin.com/in/ajay-sharma-4466a718b/)
