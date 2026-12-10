@@ -1,6 +1,6 @@
 # Ajay Sharma
 
-I trained in physics and have moved into machine learning. I completed an integrated BS-MS in Physics at IISER Mohali, and I am now a student in the founding MSAI cohort at Plaksha University.
+I hava a background in physics and have moved into machine learning. I completed an integrated BS-MS in Physics at IISER Mohali, and I am now a student in the founding MSAI cohort at Plaksha University.
 
 My work is in machine learning. I want to understand how neural networks learn, what they represent internally, and why they behave the way they do. I follow current research closely, especially in interpretability and world models.
 
